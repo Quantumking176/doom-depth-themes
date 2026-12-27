@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "neon-emerald",
+      "name": "Neon Doom",
+      "hourTop": "#00FF88",
+      "hourBot": "#00D16B",
+      "minTop": "#FFFFFF",
+      "minBot": "#CCFFE6",
+      "secTop": "#00FFAA",
+      "secBot": "#00C878",
+      "glow": "#E000FF88",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "cyber-ice",
+      "name": "Cyber Ice",
+      "hourTop": "#00F0FF",
+      "hourBot": "#00B8FF",
+      "minTop": "#FFFFFF",
+      "minBot": "#D6F7FF",
+      "secTop": "#FF2A85",
+      "secBot": "#C8005E",
+      "glow": "#E000F0FF",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "solar-gold",
+      "name": "Solar Gold",
+      "hourTop": "#FFEA00",
+      "hourBot": "#FF9E00",
+      "minTop": "#FFFFFF",
+      "minBot": "#FFF6CC",
+      "secTop": "#FF5E00",
+      "secBot": "#D83A00",
+      "glow": "#E0FFD000",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "crimson-pulse",
+      "name": "Crimson",
+      "hourTop": "#FF2A55",
+      "hourBot": "#D6002E",
+      "minTop": "#FFFFFF",
+      "minBot": "#FFD6DE",
+      "secTop": "#FFEA00",
+      "secBot": "#FF9E00",
+      "glow": "#E0FF2A55",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "acid-lime",
+      "name": "Acid Lime",
+      "hourTop": "#C6FF00",
+      "hourBot": "#76FF03",
+      "minTop": "#FFFFFF",
+      "minBot": "#ECFFD6",
+      "secTop": "#00FF88",
+      "secBot": "#00C853",
+      "glow": "#E0B2FF00",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "hyper-violet",
+      "name": "Violet",
+      "hourTop": "#D47BFF",
+      "hourBot": "#9D3BFF",
+      "minTop": "#FFFFFF",
+      "minBot": "#F0DCFF",
+      "secTop": "#00F0FF",
+      "secBot": "#00B8FF",
+      "glow": "#E0C060FF",
+      "dateColor": "#FFFFFF"
+    }
+  ]
+}

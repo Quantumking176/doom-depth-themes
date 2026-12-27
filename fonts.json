@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "fonts": [
+    {
+      "id": "chakra-tech",
+      "name": "Chakra",
+      "url": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/fonts/chakra_tech.ttf"
+    },
+    {
+      "id": "audiowide-sci",
+      "name": "Audio",
+      "url": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/fonts/audiowide_sci.ttf"
+    },
+    {
+      "id": "righteous-neon",
+      "name": "Neon",
+      "url": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/fonts/righteous_neon.ttf"
+    },
+    {
+      "id": "michroma-wide",
+      "name": "Wide",
+      "url": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/fonts/michroma_wide.ttf"
+    },
+    {
+      "id": "syne-modern",
+      "name": "Syne",
+      "url": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/fonts/syne_modern.ttf"
+    }
+  ]
+}
