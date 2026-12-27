@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "doctor-doom",
+      "name": "Doctor Doom",
+      "bg": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/doctor-doom/bg.jpg",
+      "fg": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/doctor-doom/fg.webp",
+      "thumb": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/doctor-doom/thumb.jpg",
+      "hourTop": "#6CD68E",
+      "hourBot": "#277A47",
+      "minTop": "#F4F9F5",
+      "minBot": "#B0CCBA",
+      "glow": "#7830B960",
+      "dateColor": "#F5F9F6",
+      "topY": 0.088,
+      "scale": 1.0,
+      "grunge": 0.72
+    }
+  ]
+}
