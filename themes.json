@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "themes": [
     {
       "id": "doctor-doom",
@@ -16,6 +16,22 @@
       "topY": 0.088,
       "scale": 1.0,
       "grunge": 0.72
+    },
+    {
+      "id": "doom-energy",
+      "name": "Doom Energy",
+      "bg": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/doom-energy/bg.jpg",
+      "fg": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/doom-energy/fg.webp",
+      "thumb": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/doom-energy/thumb.jpg",
+      "hourTop": "#00FF88",
+      "hourBot": "#00D16B",
+      "minTop": "#FFFFFF",
+      "minBot": "#CCFFE6",
+      "glow": "#CC00FF88",
+      "dateColor": "#FFFFFF",
+      "topY": 0.145,
+      "scale": 1.08,
+      "grunge": 0.0
     }
   ]
 }
