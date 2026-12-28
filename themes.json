@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "themes": [
     {
       "id": "doctor-doom",
@@ -31,6 +31,22 @@
       "dateColor": "#FFFFFF",
       "topY": 0.145,
       "scale": 1.08,
+      "grunge": 0.0
+    },
+    {
+      "id": "soft-portrait",
+      "name": "Soft Portrait",
+      "bg": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/soft-portrait/bg.jpg",
+      "fg": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/soft-portrait/fg.webp",
+      "thumb": "https://raw.githubusercontent.com/Quantumking176/doom-depth-themes/main/themes/soft-portrait/thumb.jpg",
+      "hourTop": "#FFFFFF",
+      "hourBot": "#FFE0F0",
+      "minTop": "#FF85C2",
+      "minBot": "#FF3E9E",
+      "glow": "#CCFF69B4",
+      "dateColor": "#FFFFFF",
+      "topY": 0.068,
+      "scale": 0.96,
       "grunge": 0.0
     }
   ]

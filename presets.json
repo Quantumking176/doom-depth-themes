@@ -1,6 +1,54 @@
 {
-  "version": 1,
+  "version": 2,
   "presets": [
+    {
+      "id": "sakura-pink",
+      "name": "Sakura",
+      "hourTop": "#FFB7D5",
+      "hourBot": "#FF7EB6",
+      "minTop": "#FFFFFF",
+      "minBot": "#FFE6F0",
+      "secTop": "#FF4DA6",
+      "secBot": "#E60073",
+      "glow": "#E0FF8FC7",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "hot-pink",
+      "name": "Hot Pink",
+      "hourTop": "#FF2E93",
+      "hourBot": "#D4006A",
+      "minTop": "#FFFFFF",
+      "minBot": "#FFD6EA",
+      "secTop": "#FF7EC3",
+      "secBot": "#FF2E93",
+      "glow": "#E0FF2E93",
+      "dateColor": "#FFFFFF"
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold",
+      "hourTop": "#FFC4C4",
+      "hourBot": "#E8929A",
+      "minTop": "#FFFFFF",
+      "minBot": "#FFF0F0",
+      "secTop": "#FFA0A8",
+      "secBot": "#C86D78",
+      "glow": "#E0FF9EAE",
+      "dateColor": "#FFF5F5"
+    },
+    {
+      "id": "berry-glow",
+      "name": "Berry Pink",
+      "hourTop": "#FF66C4",
+      "hourBot": "#C21875",
+      "minTop": "#FFE3F4",
+      "minBot": "#FF9AD8",
+      "secTop": "#FFFFFF",
+      "secBot": "#FFD1EC",
+      "glow": "#E0FF66C4",
+      "dateColor": "#FFFFFF"
+    },
     {
       "id": "neon-emerald",
       "name": "Neon Doom",
